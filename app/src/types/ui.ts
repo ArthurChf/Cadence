@@ -1,5 +1,6 @@
 export type Size =
-    'xs'
+    '2xs'
+    | 'xs'
     | 'sm'
     | 'md'
     | 'lg'
@@ -12,4 +13,9 @@ export type IconName =
     | 'settings'
     | 'chevron-right'
     | 'plus'
-    | 'x';
+    | 'x'
+    | 'check'
+    | 'chevron-left'
+    | 'copy-check'
+    | 'circle-check'
+    | 'circle-x';

@@ -1,0 +1,12 @@
+{
+    "required": "Ce champ est requis",
+    "invalid": "Valeur invalide",
+    "tooShort": "{minimum} caractère minimum | {minimum} caractères minimum",
+    "tooLong": "{maximum} caractère maximum | {maximum} caractères maximum",
+    "tooSmall": "Doit être supérieur ou égal à {minimum}",
+    "tooBig": "Doit être inférieur ou égal à {maximum}",
+    "tooFewItems": "Sélectionne au moins {minimum} élément | Sélectionne au moins {minimum} éléments",
+    "tooManyItems": "Sélectionne au plus {maximum} élément | Sélectionne au plus {maximum} éléments",
+    "selectionRequired": "Sélectionne une option",
+    "sessionNameTaken": "Une séance porte déjà ce nom"
+}

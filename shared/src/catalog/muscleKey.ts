@@ -7,11 +7,3 @@ export type MuscleKey =
     | 'QUADRICEPS'
     | 'TRAPEZIUS'
     | 'TRICEPS';
-
-export type ExerciseKey =
-    '';
-
-export type CatalogExercise = {
-    key: ExerciseKey;
-    muscleKeys: MuscleKey[];
-};
